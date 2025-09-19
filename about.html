@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us -</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    body {
+        
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar-brand {
+        font-weight: bold;
+    }
+    .food-section {
+        padding: 80px 0;
+        color: #fff;
+    }
+    .food-section:nth-child(even) {
+        background-color: #f8f9fa;
+        color: #333;
+    }
+    .food-section img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .food-title {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .food-title i {
+        color: #dc3545;
+    }
+    footer {
+        background-color: #343a40;
+        color: white;
+        padding: 20px 0;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+    <div id="header"></div>
+<script>
+    $(function(){
+        $('#header').load('header.html'); // Single navbar
+        $('#footer').load('footer.html'); // Single footer
+    });
+</script>
+<!-- About Header -->
+<section class="text-center py-5 bg-danger text-white">
+    <div class="container">
+        <h1>About pasta and pizza</h1>
+        <p class="lead">Serving the freshest Pizza, Pasta, Sandwiches, Beverages, Garlic Bread, and Desserts with love and passion.</p>
+    </div>
+</section>
+
+<!-- Pizza Section -->
+<section class="food-section bg-warning text-dark">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="food-title"><i class="fas fa-pizza-slice"></i> Pizza</h2>
+                <p>Our pizzas are freshly baked with premium ingredients and perfect toppings. Enjoy classic Margherita, Pepperoni, or gourmet options for every taste.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="gourmet.jpg" alt="Pizza">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pasta Section -->
+<section class="food-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 order-md-2">
+                <h2 class="food-title"><i class="fas fa-utensils"></i> Pasta</h2>
+                <p>Delight in our pasta dishes, from creamy Alfredo to spicy Arrabbiata. Freshly made sauces and ingredients ensure authentic Italian flavors.</p>
+            </div>
+            <div class="col-md-6 order-md-1">
+                <img src="p.jpg" alt="Pasta">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sandwich Section -->
+<section class="food-section bg-warning text-dark">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="food-title"><i class="fas fa-bread-slice"></i> Sandwich</h2>
+                <p>Fresh bread, crisp veggies, and tasty fillings make our sandwiches perfect for a quick meal or a wholesome snack.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="breakfast sandwhich 5.jpg" alt="Sandwich">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Beverages Section -->
+<section class="food-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 order-md-2">
+                <h2 class="food-title"><i class="fas fa-coffee"></i> Beverages</h2>
+                <p>Refreshing drinks for every mood! Juices, shakes, sodas, and more to complement your meal perfectly.</p>
+            </div>
+            <div class="col-md-6 order-md-1">
+                <img src="drink.jpg" alt="Beverages">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Garlic Bread Section -->
+<section class="food-section bg-warning text-dark">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="food-title"><i class="fas fa-bread-slice"></i> Garlic Bread</h2>
+                <p>Soft, buttery, and loaded with garlic. Perfectly baked garlic bread to pair with your favorite meals.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="img80jpg.webp" alt="Garlic Bread">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dessert Section -->
+<section class="food-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 order-md-2">
+                <h2 class="food-title"><i class="fas fa-ice-cream"></i> Dessert</h2>
+                <p>End your meal with sweetness! Cakes, pastries, chocolates, and other treats to satisfy every craving.</p>
+            </div>
+            <div class="col-md-6 order-md-1">
+                <img src="brown.jpg" alt="Dessert">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- Footer -->
+<footer>
+    <div class="container text-center">
+        <p>&copy; 2025 Foodies. All Rights Reserved.</p>
+        <p>
+            <a href="privacy.html" class="text-white me-3">Privacy Policy</a>
+            <a href="terms.html" class="text-white">Terms & Conditions</a>
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+    $(function(){
+        $('#header').load('header.html');
+        });
+</script>
+</body>
+</html>
+    <p class="text-center" style="margin:0;">&copy; 2025 Foodies. All rights reserved.</p>
+  </div>
+

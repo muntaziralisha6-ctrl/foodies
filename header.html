@@ -1,0 +1,93 @@
+<!-- Header / Navbar -->
+<header>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">pizza and pasta </a>
+    <!-- Toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <!-- Menu Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="menuDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu bg-dark" aria-labelledby="menuDropdown">
+            <li><a class="dropdown-item text-warning" href="#pizza">Pizza</a></li>
+            <li><a class="dropdown-item text-warning" href="#pasta">Pasta</a></li>
+            <li><a class="dropdown-item text-warning" href="#sandwich">Sandwich</a></li>
+            <li><a class="dropdown-item text-warning" href="#garlic">Garlic Bread</a></li>
+            <li><a class="dropdown-item text-warning" href="#beverages">Beverages</a></li>
+            <li><a class="dropdown-item text-warning" href="#dessert">Dessert</a></li>
+          </ul>
+        </li>
+
+        <!-- Other links -->
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="franchise.html">Franchise</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+      </ul>
+
+      <!-- Cart Button -->
+      <button class="btn btn-warning position-relative" type="button" onclick="toggleCartBox()">
+        🛒 Cart (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Cart Box -->
+<div id="cart-box" style="display:none; position:absolute; top:60px; right:10px; width:300px; background:#222; color:white; border:1px solid #ffcc00; padding:10px; z-index:1000;">
+  <h5>🛒 Your Order</h5>
+  <div id="cart-items"></div>
+  <p><strong>Total: </strong><span id="cart-total">0</span> PKR</p>
+  <button class="btn btn-success w-100" onclick="placeOrder()">Place Order</button>
+</div>
+</header>
+
+<script>
+let cart = [];
+let total = 0;
+
+function toggleCartBox() {
+  const box = document.getElementById('cart-box');
+  box.style.display = (box.style.display === 'none') ? 'block' : 'none';
+}
+
+function addToCart(name, price) {
+  cart.push({name, price});
+  total += price;
+  document.getElementById("cart-count").innerText = cart.length;
+  displayCart();
+}
+
+function displayCart() {
+  let cartItemsDiv = document.getElementById('cart-items');
+  cartItemsDiv.innerHTML = "";
+  cart.forEach(item => {
+    cartItemsDiv.innerHTML += `<p>${item.name} - ${item.price} PKR</p>`;
+  });
+  document.getElementById("cart-total").innerText = total;
+}
+
+function placeOrder() {
+  if(cart.length === 0){
+    alert("Your cart is empty!");
+  } else {
+    alert("✅ Order placed successfully!");
+    cart = [];
+    total = 0;
+    document.getElementById("cart-count").innerText = 0;
+    displayCart();
+    document.getElementById('cart-box').style.display = 'none'; // close box after order
+  }
+}
+</script>

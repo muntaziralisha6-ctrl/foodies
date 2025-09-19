@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Gallery</title>
+  <style>
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #111;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      padding: 5px 10px;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #222;
+      min-width: 150px;
+      z-index: 1;
+      text-align: left;
+      border-radius: 5px;
+    }
+    .dropdown-content a {
+      color: #fff;
+      padding: 8px 12px;
+      display: block;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Sections */
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .section h2 {
+      color: yellow;
+      margin-bottom: 40px;
+    }
+
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #111;
+      width: 220px;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+    .card h4 {
+      margin: 10px 0;
+    }
+    .card button {
+      background-color: yellow;
+      border: none;
+      padding: 5px 10px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+     body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .section h2 {
+      color: yellow;
+      margin-bottom: 40px;
+    }
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background-color:white;
+      width: 220px;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+    .card h4 {
+      margin: 10px 0;
+    }
+    .card button {
+      background-color: yellow;
+      border: none;
+      padding: 5px 10px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+  </style>
+   
+  </style>
+</head>
+<body>
+
+<!-- Pizza Section -->
+<section class="section" id="pizza">
+  <h2>Pizza</h2>
+  <div class="cards-container">
+    <!-- 10 Pizza Cards -->
+    <div class="card"><img src="four7.jpg" alt="Pizza 1"><h4>Pizza 1</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="img - Copy.png" alt="Pizza 2"><h4>Pizza 2</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="spicy.jpg" alt="Pizza 3"><h4>Pizza 3</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="meat.jpg" alt="Pizza 4"><h4>Pizza 4</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="italin.jpg" alt="Pizza 5"><h4>Pizza 5</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="max.jfif" alt="Pizza 6"><h4>Pizza 6</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="bb.jpg" alt="Pizza 7"><h4>Pizza 7</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="veggie.jpg" alt="Pizza 8"><h4>Pizza 8</h4><button>Add to Cart</button></div>
+  
+  </div>
+</section>
+
+<!-- Pasta Section -->
+<section class="section" id="pasta">
+  <h2>Pasta</h2>
+  <div class="cards-container">
+    <!-- 10 Pasta Cards -->
+    <div class="card"><img src="f.jpg" alt="Pasta 1"><h4>Pasta 1</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="p.jpg" alt="Pasta 2"><h4>Pasta 2</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="pa.jpg" alt="Pasta 3"><h4>Pasta 3</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="r.jpg" alt="Pasta 4"><h4>Pasta 4</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="gb.jpg" alt="Pasta 5"><h4>Pasta 5</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="spegatti.jpg" alt="Pasta 6"><h4>Pasta 6</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="seafood.jpg" alt="Pasta 7"><h4>Pasta 7</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="bc.jpg" alt="Pasta 8"><h4>Pasta 8</h4><button>Add to Cart</button></div>
+   
+  </div>
+</section>
+
+<!-- Sandwich Section -->
+<section class="section" id="sandwich">
+  <h2>Sandwich</h2>
+  <div class="cards-container">
+    <!-- 10 Sandwich Cards -->
+    <div class="card"><img src="club sand which 1.jfif" alt="Sandwich 1"><h4>Sandwich 1</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="chicken sandwhich 4.webp" alt="Sandwich 2"><h4>Sandwich 2</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="grilled cheese sand which 2.jpg" alt="Sandwich 3"><h4>Sandwich 3</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="submarine sandwhich 7.webp" alt="Sandwich 4"><h4>Sandwich 4</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="chicken warp8.webp" alt="Sandwich 5"><h4>Sandwich 5</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="breakfast sandwhich 5.jpg" alt="Sandwich 6"><h4>Sandwich 6</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="tuna.jpg" alt="Sandwich 7"><h4>Sandwich 7</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="turkey.jpg" alt="Sandwich 8"><h4>Sandwich 8</h4><button>Add to Cart</button></div>
+  </div>
+</section>
+
+<!-- Beverages Section -->
+<section class="section" id="beverages">
+  <h2>Beverages</h2>
+  <div class="cards-container">
+    <!-- 10 Beverage Cards -->
+    <div class="card"><img src="pepsi.jpg" alt="Beverage 1"><h4>Beverage 1</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="coca.jpg" alt="Beverage 2"><h4>Beverage 2</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="lemon.jpg" alt="Beverage 3"><h4>Beverage 3</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="ice.jpg" alt="Beverage 4"><h4>Beverage 4</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="green.jpg" alt="Beverage 5"><h4>Beverage 5</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="milk.jpg" alt="Beverage 6"><h4>Beverage 6</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="coffee.jpg" alt="Beverage 7"><h4>Beverage 7</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="orange.jpg" alt="Beverage 8"><h4>Beverage 8</h4><button>Add to Cart</button></div>
+    
+</section>
+
+<!-- Dessert Section -->
+<section class="section" id="dessert">
+  <h2>Dessert</h2>
+  <div class="cards-container">
+    <!-- 10 Dessert Cards -->
+    <div class="card"><img src="chocolate cake 1.jpeg" alt="Dessert 1"><h4>Dessert 1</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="icecreame 2.webp" alt="Dessert 2"><h4>Dessert 2</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="dounet 8.webp" alt="Dessert 3"><h4>Dessert 3</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="cheese cake 6.jfif" alt="Dessert 4"><h4>Dessert 4</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="macroons.jpg" alt="Dessert 5"><h4>Dessert 5</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="browines 5.jfif" alt="Dessert 6"><h4>Dessert 6</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="pudding.jpg"alt="Dessert 7"><h4>Dessert 7</h4><button>Add to Cart</button></div>
+    <div class="card"><img src="cupcake 3.webp" alt="Dessert 8"><h4>Dessert 8</h4><button>Add to Cart</button></div>
+    
+  </div>
+</section>
+
+</body>
+<!-- Footer Section with Location -->
+<footer class="bg-dark text-white mt-5 p-4">
+  <div class="container text-center">
+    <p>© 2025 Foodie. All Rights Reserved.</p>
+    <p>Contact: info@foodie.com | +92 300 1234567</p>
+    <p>Location: Karachi, Pakistan</p>
+    
+</html>
